@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Double Beef Burger",
+        "price": "$20",
+        "image": "images/burger1.jpg"
+    },
+    {
+        "id": 2,
+        "name": "checken",
+        "price": "$30",
+        "image": "images/checken.jpg"
+    },
+    {
+        "id": 3,
+        "name": "checken1",
+        "price": "$25",
+        "image": "images/checken1.jpg"
+    },
+    {
+        "id": 4,
+        "name": "checken2",
+        "price": "$35",
+        "image": "images/checken2.jpg"
+    },
+    {
+        "id": 5,
+        "name": "checken3",
+        "price": "$40",
+        "image": "images/checken3.jpg"
+    },
+    {
+        "id": 6,
+        "name": "checken4",
+        "price": "$50",
+        "image": "images/checken4.jpg"
+    },
+    {
+        "id": 7,
+        "name": "checken4",
+        "price": "$50",
+        "image": "images/checken4.jpg"
+    },
+    {
+        "id": 8,
+        "name": "checken4",
+        "price": "$50",
+        "image": "images/checken4.jpg"
+    }
+]
